@@ -1,0 +1,5 @@
+# Environment requirement
+# Python >= 3.10 (tested with 3.13)
+
+# Runtime dependencies
+pyvis==0.3.2

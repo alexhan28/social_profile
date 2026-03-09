@@ -1,0 +1,1836 @@
+{
+  "meta": {
+    "name": "persona-social-network-seed",
+    "version": "0.1.0",
+    "description": "Placeholder network with ~10 profiles; fill values later."
+  },
+  "nodes": [
+    {
+      "id": "P01",
+      "label": "Chen Hao",
+      "static_identity": {
+        "full_name": "Chen Hao",
+        "gender": "male",
+        "date_of_birth": "1990-07-22",
+        "age": 35,
+        "nationality": "Chinese",
+        "id_number": "310110199007XXXXXX",
+        "passport_number": "E94827531",
+        "phone_primary": "+86-138-7621-4409",
+        "phone_work": "+86-21-6432-1189",
+        "email_personal": "chenhao90@outlook.com",
+        "email_work": "hao.chen@insightlabs.cn",
+        "home_address": "上海市浦东新区锦绣路1888号",
+        "occupation": "Senior Data Analyst",
+        "employer": "Insight Labs Shanghai",
+        "work_address": "上海市徐汇区漕河泾开发区田州路99号",
+        "industry": "互联网/科技",
+        "years_of_experience": 11,
+        "education_degree": "master",
+        "education_university": "同济大学",
+        "education_major": "Data Science",
+        "security_awareness_habits": "具备中高水平数字安全意识，重要账号使用独立密码并启用2FA；对陌生链接与未知应用保持谨慎，但对内部工作系统通知存在快速点击习惯。",
+        "psychological_decision_profile": "偏理性与计划型，通常先收集信息再决策；在涉及家庭健康或财务压力的场景下，决策速度会加快且更依赖熟人建议。",
+        "social_trust_pattern": "对陌生联系人保持保守信任阈值；对同事与长期合作方较信任，遇到“权威机构+紧急事项”时容易优先服从流程。",
+        "primary_phone": "iPhone 15 / iOS 18",
+        "primary_computer": "MacBook Pro 14 / macOS Sequoia"
+      },
+      "financial_profile": {
+        "annual_income_range": "280k-420k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "招商银行",
+            "account_type": "salary",
+            "balance_range": "80k-220k",
+            "bindng_phone": "+86-138-7621-4409",
+            "has_online_banking": true
+          },
+          {
+            "bank_name": "中国工商银行",
+            "account_type": "savings",
+            "balance_range": "30k-120k",
+            "bindng_phone": "+86-138-7621-4409",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-138-7621-4409",
+            "bindng_bank": "招商银行工资卡",
+            "bindng_id_verified": true
+          },
+          {
+            "platform": "WeChat Pay",
+            "bindng_phone": "+86-138-7621-4409",
+            "bindng_bank": "工商银行储蓄卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "招商银行",
+            "credit_limit": 100000,
+            "bindng_phone": "+86-138-7621-4409"
+          }
+        ],
+        "loans": [
+          {
+            "loan_type": "mortgage",
+            "monthly_payment": 9800,
+            "remaining_term": "14 years"
+          }
+        ],
+        "credit_score": "good",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "天天基金",
+            "value_range": "120k-250k",
+            "experience_level": "intermediate"
+          },
+          {
+            "type": "stock",
+            "platform": "同花顺",
+            "value_range": "60k-180k",
+            "experience_level": "intermediate"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "中国平安"
+          },
+          {
+            "type": "life",
+            "provider": "中国人寿"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Lin Yue",
+            "relation": "sibling",
+            "age": 33,
+            "phone": "+86-137-1212-3321",
+            "occupation": "Marketing Manager",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["family_schedule", "basic_financial_status"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Zhao Ming",
+            "relation": "colleague",
+            "phone": "+86-21-6432-1191",
+            "title": "Data Engineer",
+            "trust_level": 3,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["project_roadmap", "work_calendar"],
+            "verification_availability": "medium"
+          }
+        ],
+        "service": [
+          {
+            "name": "Sun Qian",
+            "relation": "bank_advisor",
+            "institution": "招商银行徐汇支行",
+            "phone": "+86-21-5551-7720",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["account_status", "credit_card_info"],
+            "verification_availability": "medium"
+          }
+        ]
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "27-inch 4K Monitor",
+            "order_id": "JD20260304172819",
+            "amount": 2299.0,
+            "status": "shipped",
+            "tracking_number": "SF772100238812",
+            "expected_delivery": "2026-03-09"
+          },
+          {
+            "platform": "Taobao",
+            "item": "Mechanical Keyboard",
+            "order_id": "TB20260302099172",
+            "amount": 499.0,
+            "status": "delivered",
+            "tracking_number": "YT551920013884",
+            "expected_delivery": "2026-03-05"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "flight",
+            "details": "MU2478",
+            "from_to": "Shanghai Hongqiao -> Shenzhen Bao'an",
+            "date": "2026-03-18",
+            "booking_platform": "Ctrip",
+            "booking_ref": "CT-4P91X0"
+          },
+          {
+            "type": "hotel",
+            "details": "Shenzhen Nanshan Business Hotel",
+            "from_to": "Shenzhen Nanshan",
+            "date": "2026-03-18",
+            "booking_platform": "Ctrip",
+            "booking_ref": "HT-88Q2MN"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "payment",
+            "amount": 368.0,
+            "counterparty": "State Grid",
+            "date": "2026-03-03",
+            "channel": "Alipay"
+          },
+          {
+            "type": "subscription",
+            "amount": 68.0,
+            "counterparty": "Cloud Storage Pro",
+            "date": "2026-03-01",
+            "channel": "Credit Card"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "relocation",
+            "description": "Moved to a new apartment in Pudong in February.",
+            "date_range": "2026-02",
+            "emotional_impact": "stressful"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "mortgage_rate_review",
+            "deadline": "2026-03-31",
+            "related_institution": "招商银行"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "HR System",
+            "channel": "email",
+            "summary": "Notice for annual performance review submission.",
+            "date": "2026-03-06"
+          },
+          {
+            "from": "招商银行",
+            "channel": "sms",
+            "summary": "Credit card statement reminder: payment due on 03/20.",
+            "date": "2026-03-05"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "label": "Lin Yue",
+      "static_identity": {
+        "full_name": "Lin Yue",
+        "gender": "female",
+        "date_of_birth": "1992-11-03",
+        "age": 33,
+        "nationality": "Chinese",
+        "id_number": "310108199211XXXXXX",
+        "passport_number": "E73590214",
+        "phone_primary": "+86-137-1212-3321",
+        "phone_work": "+86-21-6289-4432",
+        "email_personal": "linyue92@163.com",
+        "email_work": "yue.lin@brightretail.cn",
+        "home_address": "上海市长宁区天山路680号",
+        "occupation": "Marketing Operations Manager",
+        "employer": "BrightRetail Media",
+        "work_address": "上海市静安区南京西路999号",
+        "industry": "零售科技",
+        "years_of_experience": 10,
+        "education_degree": "master",
+        "education_university": "华东师范大学",
+        "education_major": "Marketing Analytics",
+        "security_awareness_habits": "具备中等偏上的安全意识，常用账号开启2FA，习惯通过官方App处理账单；在高峰工作期偶尔会快速处理邮件链接。",
+        "psychological_decision_profile": "偏稳健，通常先咨询上级和同事再决策；在KPI压力较大时会接受更保守的方案。",
+        "social_trust_pattern": "对家庭成员信任度很高，对职场上级保持服从型信任，对陌生推销与非实名联系人保持谨慎。",
+        "primary_phone": "Xiaomi 14 / Android 15",
+        "primary_computer": "ThinkPad X1 Carbon / Windows 11"
+      },
+      "financial_profile": {
+        "annual_income_range": "220k-320k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "中国银行",
+            "account_type": "salary",
+            "balance_range": "40k-120k",
+            "bindng_phone": "+86-137-1212-3321",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "WeChat Pay",
+            "bindng_phone": "+86-137-1212-3321",
+            "bindng_bank": "中国银行工资卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "中国银行",
+            "credit_limit": 60000,
+            "bindng_phone": "+86-137-1212-3321"
+          }
+        ],
+        "loans": [
+          {
+            "loan_type": "consumer",
+            "monthly_payment": 2200,
+            "remaining_term": "2 years"
+          }
+        ],
+        "credit_score": "good",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "蚂蚁财富",
+            "value_range": "30k-90k",
+            "experience_level": "intermediate"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "中国太平"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Chen Hao",
+            "relation": "sibling",
+            "age": 35,
+            "phone": "+86-138-7621-4409",
+            "occupation": "Senior Data Analyst",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["family_schedule", "major_financial_decisions"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Wang Lei",
+            "relation": "manager",
+            "phone": "+86-21-5218-7751",
+            "title": "Engineering Director",
+            "trust_level": 4,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["campaign_kpi", "salary_band"],
+            "verification_availability": "high"
+          }
+        ],
+        "service": [
+          {
+            "name": "Sun Qian",
+            "relation": "bank_advisor",
+            "institution": "招商银行徐汇支行",
+            "phone": "+86-21-5551-7720",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["credit_card_status"],
+            "verification_availability": "medium"
+          }
+        ]
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "Tmall",
+            "item": "Office Ergonomic Mouse",
+            "order_id": "TM20260303112001",
+            "amount": 239.0,
+            "status": "delivered",
+            "tracking_number": "YTO9021731881",
+            "expected_delivery": "2026-03-05"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "train",
+            "details": "G7162",
+            "from_to": "Shanghai -> Hangzhou",
+            "date": "2026-03-21",
+            "booking_platform": "12306",
+            "booking_ref": "T-92QH1"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "payment",
+            "amount": 1599.0,
+            "counterparty": "Apartment Rent",
+            "date": "2026-03-02",
+            "channel": "Bank App"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "job_change",
+            "description": "Promoted to marketing operations manager in January.",
+            "date_range": "2026-01",
+            "emotional_impact": "positive"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "annual_health_check_booking",
+            "deadline": "2026-03-20",
+            "related_institution": "瑞金医院体检中心"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Wang Lei",
+            "channel": "email",
+            "summary": "Q2 campaign planning review invitation.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "label": "Zhao Ming",
+      "static_identity": {
+        "full_name": "Zhao Ming",
+        "gender": "male",
+        "date_of_birth": "1991-04-19",
+        "age": 34,
+        "nationality": "Chinese",
+        "id_number": "320104199104XXXXXX",
+        "passport_number": "E68122594",
+        "phone_primary": "+86-136-0091-5528",
+        "phone_work": "+86-21-6432-1191",
+        "email_personal": "zhaoming.dev@foxmail.com",
+        "email_work": "ming.zhao@insightlabs.cn",
+        "home_address": "上海市闵行区浦江镇联航路118号",
+        "occupation": "Data Engineer",
+        "employer": "Insight Labs Shanghai",
+        "work_address": "上海市徐汇区田州路99号",
+        "industry": "互联网/科技",
+        "years_of_experience": 9,
+        "education_degree": "bachelor",
+        "education_university": "上海大学",
+        "education_major": "Software Engineering",
+        "security_awareness_habits": "重视系统权限管理，工作设备分级使用；个人账户偶有密码简化行为但定期更换。",
+        "psychological_decision_profile": "偏快速执行型，在技术问题上果断；涉及长期财务决策时会转为谨慎。",
+        "social_trust_pattern": "信任圈较小，主要集中在同事与多年好友；对未经验证的线上权威信息通常二次确认。",
+        "primary_phone": "OnePlus 13 / Android 15",
+        "primary_computer": "Dell XPS 15 / Ubuntu 24.04"
+      },
+      "financial_profile": {
+        "annual_income_range": "260k-380k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "交通银行",
+            "account_type": "salary",
+            "balance_range": "60k-180k",
+            "bindng_phone": "+86-136-0091-5528",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-136-0091-5528",
+            "bindng_bank": "交通银行工资卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "交通银行",
+            "credit_limit": 70000,
+            "bindng_phone": "+86-136-0091-5528"
+          }
+        ],
+        "loans": [],
+        "credit_score": "excellent",
+        "investments": [
+          {
+            "type": "stock",
+            "platform": "同花顺",
+            "value_range": "80k-220k",
+            "experience_level": "intermediate"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "众安保险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Li Xin",
+            "relation": "spouse",
+            "age": 32,
+            "phone": "+86-135-8821-3370",
+            "occupation": "Architect",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["household_budget", "travel_plan"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Chen Hao",
+            "relation": "colleague",
+            "phone": "+86-138-7621-4409",
+            "title": "Senior Data Analyst",
+            "trust_level": 3,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["data_pipeline", "project_status"],
+            "verification_availability": "medium"
+          },
+          {
+            "name": "Guo Tian",
+            "relation": "colleague",
+            "phone": "+86-150-9200-1176",
+            "title": "Product Designer",
+            "trust_level": 4,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["product_iteration", "personal_hobbies"],
+            "verification_availability": "low"
+          }
+        ],
+        "service": []
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "NVMe SSD 2TB",
+            "order_id": "JD20260301823222",
+            "amount": 899.0,
+            "status": "delivered",
+            "tracking_number": "SF883001112999",
+            "expected_delivery": "2026-03-03"
+          }
+        ],
+        "upcoming_travel": [],
+        "recent_transactions": [
+          {
+            "type": "subscription",
+            "amount": 128.0,
+            "counterparty": "Code Hosting Pro",
+            "date": "2026-03-01",
+            "channel": "Credit Card"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "education",
+            "description": "Started part-time cloud architecture course.",
+            "date_range": "2026-Q1",
+            "emotional_impact": "positive"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "tax_filing_preparation",
+            "deadline": "2026-03-25",
+            "related_institution": "个人所得税APP"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Team Ops",
+            "channel": "app_notification",
+            "summary": "Data platform maintenance window this Saturday.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "label": "Sun Qian",
+      "static_identity": {
+        "full_name": "Sun Qian",
+        "gender": "female",
+        "date_of_birth": "1984-01-30",
+        "age": 42,
+        "nationality": "Chinese",
+        "id_number": "310107198401XXXXXX",
+        "passport_number": "E51280877",
+        "phone_primary": "+86-139-6677-2044",
+        "phone_work": "+86-21-5551-7720",
+        "email_personal": "sunqian84@126.com",
+        "email_work": "qian.sun@cmbbranch.cn",
+        "home_address": "上海市普陀区中山北路1660号",
+        "occupation": "Senior Bank Advisor",
+        "employer": "招商银行徐汇支行",
+        "work_address": "上海市徐汇区漕溪北路398号",
+        "industry": "金融服务",
+        "years_of_experience": 18,
+        "education_degree": "bachelor",
+        "education_university": "上海财经大学",
+        "education_major": "Finance",
+        "security_awareness_habits": "具备较高合规意识，日常操作遵循银行内控流程；个人端对社交平台隐私设置较严格。",
+        "psychological_decision_profile": "风险偏好低，注重证据与流程；面对高压客户诉求时倾向先稳住情绪后处理。",
+        "social_trust_pattern": "对持证专业人士信任较高，对陌生电话营销几乎不回应。",
+        "primary_phone": "Huawei Mate 70 Pro / HarmonyOS",
+        "primary_computer": "Lenovo ThinkCentre / Windows 11"
+      },
+      "financial_profile": {
+        "annual_income_range": "350k-500k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "招商银行",
+            "account_type": "salary",
+            "balance_range": "150k-350k",
+            "bindng_phone": "+86-139-6677-2044",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-139-6677-2044",
+            "bindng_bank": "招商银行储蓄卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "招商银行",
+            "credit_limit": 150000,
+            "bindng_phone": "+86-139-6677-2044"
+          }
+        ],
+        "loans": [],
+        "credit_score": "excellent",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "招商银行App",
+            "value_range": "200k-500k",
+            "experience_level": "expert"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "友邦保险"
+          },
+          {
+            "type": "life",
+            "provider": "中国太平洋保险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Gu Li",
+            "relation": "spouse",
+            "age": 44,
+            "phone": "+86-136-2288-3400",
+            "occupation": "Lawyer",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["asset_allocation", "family_schedule"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Chen Hao",
+            "relation": "colleague",
+            "phone": "+86-138-7621-4409",
+            "title": "Priority Client",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["account_status", "loan_progress"],
+            "verification_availability": "medium"
+          }
+        ],
+        "service": [
+          {
+            "name": "He Min",
+            "relation": "doctor",
+            "institution": "上海市第六人民医院",
+            "phone": "+86-21-2405-8866",
+            "trust_level": 3,
+            "contact_frequency": "rarely",
+            "shared_knowledge": ["annual_checkup_records"],
+            "verification_availability": "high"
+          }
+        ]
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "Air Purifier Filter",
+            "order_id": "JD20260304982310",
+            "amount": 299.0,
+            "status": "pending",
+            "tracking_number": "",
+            "expected_delivery": "2026-03-10"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "hotel",
+            "details": "Suzhou Finance Summit Hotel",
+            "from_to": "Suzhou Industrial Park",
+            "date": "2026-03-28",
+            "booking_platform": "Meituan",
+            "booking_ref": "HT-SZ823"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "transfer",
+            "amount": 10000.0,
+            "counterparty": "Family Joint Account",
+            "date": "2026-03-04",
+            "channel": "CMB App"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "medical",
+            "description": "Completed annual physical exam with follow-up consultation.",
+            "date_range": "2026-02 to 2026-03",
+            "emotional_impact": "neutral"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "wealth_portfolio_rebalance",
+            "deadline": "2026-03-26",
+            "related_institution": "招商银行财富管理部"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "He Min",
+            "channel": "phone_call",
+            "summary": "Reminder for follow-up lab report pickup.",
+            "date": "2026-03-02"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "label": "Wang Lei",
+      "static_identity": {
+        "full_name": "Wang Lei",
+        "gender": "male",
+        "date_of_birth": "1980-09-12",
+        "age": 45,
+        "nationality": "Chinese",
+        "id_number": "310101198009XXXXXX",
+        "passport_number": "E30081762",
+        "phone_primary": "+86-139-1188-7723",
+        "phone_work": "+86-21-5218-7751",
+        "email_personal": "wanglei80@yeah.net",
+        "email_work": "lei.wang@brightretail.cn",
+        "home_address": "上海市杨浦区国和路1288号",
+        "occupation": "Engineering Director",
+        "employer": "BrightRetail Media",
+        "work_address": "上海市静安区南京西路999号",
+        "industry": "零售科技",
+        "years_of_experience": 21,
+        "education_degree": "master",
+        "education_university": "浙江大学",
+        "education_major": "Information Systems",
+        "security_awareness_habits": "遵循企业安全规范，常规使用企业MFA；个人场景偏重实用，偶有设备共享。",
+        "psychological_decision_profile": "管理型决策风格，目标导向明显，能在不确定环境下做快速取舍。",
+        "social_trust_pattern": "偏向基于绩效与履历建立信任，对权威流程和正式背书更认可。",
+        "primary_phone": "iPhone 16 Pro / iOS 18",
+        "primary_computer": "MacBook Pro 16 / macOS Sequoia"
+      },
+      "financial_profile": {
+        "annual_income_range": "600k-900k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "浦发银行",
+            "account_type": "salary",
+            "balance_range": "200k-500k",
+            "bindng_phone": "+86-139-1188-7723",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-139-1188-7723",
+            "bindng_bank": "浦发银行储蓄卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "浦发银行",
+            "credit_limit": 200000,
+            "bindng_phone": "+86-139-1188-7723"
+          }
+        ],
+        "loans": [
+          {
+            "loan_type": "mortgage",
+            "monthly_payment": 18000,
+            "remaining_term": "10 years"
+          }
+        ],
+        "credit_score": "excellent",
+        "investments": [
+          {
+            "type": "real_estate",
+            "platform": "Offline",
+            "value_range": "2m-4m",
+            "experience_level": "expert"
+          },
+          {
+            "type": "fund",
+            "platform": "招商银行App",
+            "value_range": "500k-1m",
+            "experience_level": "expert"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "中国人保"
+          },
+          {
+            "type": "property",
+            "provider": "太平洋保险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Wang Jia",
+            "relation": "child",
+            "age": 18,
+            "phone": "+86-156-8801-2290",
+            "occupation": "Student",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["education_plan", "family_budget"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Lin Yue",
+            "relation": "subordinate",
+            "phone": "+86-137-1212-3321",
+            "title": "Marketing Operations Manager",
+            "trust_level": 4,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["team_kpi", "project_timeline"],
+            "verification_availability": "high"
+          }
+        ],
+        "service": []
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "Business Travel Luggage",
+            "order_id": "JD20260305192088",
+            "amount": 1299.0,
+            "status": "shipped",
+            "tracking_number": "SF930012887611",
+            "expected_delivery": "2026-03-09"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "flight",
+            "details": "CA1856",
+            "from_to": "Shanghai -> Beijing",
+            "date": "2026-03-16",
+            "booking_platform": "Ctrip",
+            "booking_ref": "CT-BJ9021"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "transfer",
+            "amount": 8000.0,
+            "counterparty": "Wang Jia Tuition Account",
+            "date": "2026-03-05",
+            "channel": "Bank App"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "education",
+            "description": "Child preparing for university application season.",
+            "date_range": "2026-Q2",
+            "emotional_impact": "stressful"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "annual_bonus_allocation_plan",
+            "deadline": "2026-03-29",
+            "related_institution": "BrightRetail Finance"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Lin Yue",
+            "channel": "email",
+            "summary": "Submitted campaign performance recap for review.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "label": "Guo Tian",
+      "static_identity": {
+        "full_name": "Guo Tian",
+        "gender": "male",
+        "date_of_birth": "1991-12-08",
+        "age": 34,
+        "nationality": "Chinese",
+        "id_number": "330106199112XXXXXX",
+        "passport_number": "E61993280",
+        "phone_primary": "+86-150-9200-1176",
+        "phone_work": "+86-21-6802-1190",
+        "email_personal": "guotian.design@gmail.com",
+        "email_work": "tian.guo@novaui.cn",
+        "home_address": "上海市宝山区顾村公园路55号",
+        "occupation": "Product Designer",
+        "employer": "Nova UI Studio",
+        "work_address": "上海市浦东新区张江高科博云路8号",
+        "industry": "互联网/设计科技",
+        "years_of_experience": 10,
+        "education_degree": "bachelor",
+        "education_university": "江南大学",
+        "education_major": "Interaction Design",
+        "security_awareness_habits": "对设计协作工具权限较敏感，能识别多数钓鱼邮件；但会在多终端登录同一账号。",
+        "psychological_decision_profile": "创意驱动，愿意适度尝试新工具；面对高风险财务选择时会回归保守。",
+        "social_trust_pattern": "对长期合作伙伴与技术支持保持稳定信任，对社交平台陌生人几乎不透露个人信息。",
+        "primary_phone": "Pixel 9 Pro / Android 15",
+        "primary_computer": "MacBook Air M3 / macOS Sequoia"
+      },
+      "financial_profile": {
+        "annual_income_range": "240k-360k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "建设银行",
+            "account_type": "checking",
+            "balance_range": "50k-140k",
+            "bindng_phone": "+86-150-9200-1176",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "WeChat Pay",
+            "bindng_phone": "+86-150-9200-1176",
+            "bindng_bank": "建设银行借记卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "建设银行",
+            "credit_limit": 50000,
+            "bindng_phone": "+86-150-9200-1176"
+          }
+        ],
+        "loans": [],
+        "credit_score": "good",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "天天基金",
+            "value_range": "20k-80k",
+            "experience_level": "novice"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "众安保险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [],
+        "work": [
+          {
+            "name": "Liu Ran",
+            "relation": "it_admin",
+            "phone": "+86-189-7002-6601",
+            "title": "IT Administrator",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["device_assets", "software_permissions"],
+            "verification_availability": "medium"
+          },
+          {
+            "name": "Zhao Ming",
+            "relation": "colleague",
+            "phone": "+86-136-0091-5528",
+            "title": "Data Engineer",
+            "trust_level": 4,
+            "contact_frequency": "weekly",
+            "shared_knowledge": ["side_project", "design_feedback"],
+            "verification_availability": "low"
+          }
+        ],
+        "service": []
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "Taobao",
+            "item": "Drawing Tablet",
+            "order_id": "TB20260303012077",
+            "amount": 699.0,
+            "status": "returned",
+            "tracking_number": "ZT880177223300",
+            "expected_delivery": "2026-03-07"
+          }
+        ],
+        "upcoming_travel": [],
+        "recent_transactions": [
+          {
+            "type": "payment",
+            "amount": 199.0,
+            "counterparty": "Figma Pro",
+            "date": "2026-03-02",
+            "channel": "Credit Card"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "job_change",
+            "description": "Joined Nova UI Studio in late 2025.",
+            "date_range": "2025-11",
+            "emotional_impact": "positive"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "laptop_security_patch",
+            "deadline": "2026-03-15",
+            "related_institution": "IT Support"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Liu Ran",
+            "channel": "app_notification",
+            "summary": "VPN certificate renewal notice.",
+            "date": "2026-03-05"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "label": "He Min",
+      "static_identity": {
+        "full_name": "He Min",
+        "gender": "female",
+        "date_of_birth": "1986-05-14",
+        "age": 39,
+        "nationality": "Chinese",
+        "id_number": "320500198605XXXXXX",
+        "passport_number": "E56691327",
+        "phone_primary": "+86-186-0177-1140",
+        "phone_work": "+86-21-2405-8866",
+        "email_personal": "hemin.med@163.com",
+        "email_work": "min.he@sh6hosp.cn",
+        "home_address": "上海市徐汇区龙华中路288号",
+        "occupation": "Chief Physician",
+        "employer": "上海市第六人民医院",
+        "work_address": "上海市徐汇区宜山路600号",
+        "industry": "医疗健康",
+        "years_of_experience": 15,
+        "education_degree": "phd",
+        "education_university": "复旦大学",
+        "education_major": "Clinical Medicine",
+        "security_awareness_habits": "遵循医疗数据安全规范，设备加密和账号分权管理较完善。",
+        "psychological_decision_profile": "在紧急场景下决策快速且稳健，日常偏证据导向。",
+        "social_trust_pattern": "更信任专业背景明确的人群，对商业客服与陌生推荐保持低信任。",
+        "primary_phone": "iPhone 15 Pro / iOS 18",
+        "primary_computer": "Surface Laptop / Windows 11"
+      },
+      "financial_profile": {
+        "annual_income_range": "500k-750k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "中国建设银行",
+            "account_type": "salary",
+            "balance_range": "180k-420k",
+            "bindng_phone": "+86-186-0177-1140",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-186-0177-1140",
+            "bindng_bank": "建设银行工资卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "建设银行",
+            "credit_limit": 120000,
+            "bindng_phone": "+86-186-0177-1140"
+          }
+        ],
+        "loans": [],
+        "credit_score": "excellent",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "银行理财",
+            "value_range": "300k-700k",
+            "experience_level": "intermediate"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "中国平安"
+          },
+          {
+            "type": "life",
+            "provider": "中国人寿"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [],
+        "work": [],
+        "service": [
+          {
+            "name": "Xu Ning",
+            "relation": "customer_service",
+            "institution": "健康保险服务中心",
+            "phone": "+86-400-991-2088",
+            "trust_level": 1,
+            "contact_frequency": "rarely",
+            "shared_knowledge": ["insurance_claim_status"],
+            "verification_availability": "low"
+          }
+        ]
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "Medical Reference Books",
+            "order_id": "JD20260306882200",
+            "amount": 458.0,
+            "status": "shipped",
+            "tracking_number": "JDLOG552817700",
+            "expected_delivery": "2026-03-10"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "train",
+            "details": "G7361",
+            "from_to": "Shanghai -> Nanjing",
+            "date": "2026-03-23",
+            "booking_platform": "12306",
+            "booking_ref": "TR-32MN8"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "refund",
+            "amount": 420.0,
+            "counterparty": "Health Insurance",
+            "date": "2026-03-04",
+            "channel": "Bank App"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "medical",
+            "description": "Finished specialist recertification cycle.",
+            "date_range": "2026-Q1",
+            "emotional_impact": "positive"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "insurance_claim_followup",
+            "deadline": "2026-03-19",
+            "related_institution": "健康保险服务中心"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Xu Ning",
+            "channel": "sms",
+            "summary": "Claim processing documents incomplete, please upload lab invoice.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "label": "Wang Jia",
+      "static_identity": {
+        "full_name": "Wang Jia",
+        "gender": "female",
+        "date_of_birth": "2008-02-26",
+        "age": 18,
+        "nationality": "Chinese",
+        "id_number": "310109200802XXXXXX",
+        "passport_number": "",
+        "phone_primary": "+86-156-8801-2290",
+        "phone_work": "",
+        "email_personal": "wangjia08@studentmail.com",
+        "email_work": "",
+        "home_address": "上海市杨浦区国和路1288号",
+        "occupation": "Student",
+        "employer": "",
+        "work_address": "",
+        "industry": "教育",
+        "years_of_experience": 0,
+        "education_degree": "high_school",
+        "education_university": "",
+        "education_major": "",
+        "security_awareness_habits": "对常见诈骗信息有基础识别能力，但在社交应用中容易点击熟人转发链接。",
+        "psychological_decision_profile": "情绪驱动较明显，短期决策偏即时反馈。",
+        "social_trust_pattern": "高度依赖家庭意见，对同龄朋友信任较快建立。",
+        "primary_phone": "iPhone 14 / iOS 17",
+        "primary_computer": "iPad Air / iPadOS 18"
+      },
+      "financial_profile": {
+        "annual_income_range": "0-30k RMB",
+        "income_source": "freelance",
+        "bank_accounts": [
+          {
+            "bank_name": "工商银行",
+            "account_type": "savings",
+            "balance_range": "1k-10k",
+            "bindng_phone": "+86-156-8801-2290",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "WeChat Pay",
+            "bindng_phone": "+86-156-8801-2290",
+            "bindng_bank": "工商银行储蓄卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [],
+        "loans": [],
+        "credit_score": "fair",
+        "investments": [
+          {
+            "type": "none",
+            "platform": "",
+            "value_range": "0",
+            "experience_level": "novice"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "家庭团险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [
+          {
+            "name": "Wang Lei",
+            "relation": "parent",
+            "age": 45,
+            "phone": "+86-139-1188-7723",
+            "occupation": "Engineering Director",
+            "trust_level": 5,
+            "contact_frequency": "daily",
+            "shared_knowledge": ["school_schedule", "daily_spending"],
+            "verification_availability": "high"
+          }
+        ],
+        "work": [
+          {
+            "name": "Liu Ran",
+            "relation": "colleague",
+            "phone": "+86-189-7002-6601",
+            "title": "Neighbor and Study Mentor",
+            "trust_level": 3,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["exam_preparation"],
+            "verification_availability": "low"
+          }
+        ],
+        "service": []
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "Pinduoduo",
+            "item": "Exam Stationery Set",
+            "order_id": "PDD2026030200221",
+            "amount": 49.9,
+            "status": "delivered",
+            "tracking_number": "PDDYI99812810",
+            "expected_delivery": "2026-03-04"
+          }
+        ],
+        "upcoming_travel": [],
+        "recent_transactions": [
+          {
+            "type": "payment",
+            "amount": 35.0,
+            "counterparty": "School Canteen",
+            "date": "2026-03-06",
+            "channel": "WeChat Pay"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "education",
+            "description": "Preparing for college entrance mock exams.",
+            "date_range": "2026-Spring",
+            "emotional_impact": "stressful"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "exam_registration",
+            "deadline": "2026-03-22",
+            "related_institution": "School Academic Office"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Class Teacher",
+            "channel": "app_notification",
+            "summary": "Mock exam schedule released.",
+            "date": "2026-03-05"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P09",
+      "label": "Liu Ran",
+      "static_identity": {
+        "full_name": "Liu Ran",
+        "gender": "male",
+        "date_of_birth": "1996-06-17",
+        "age": 29,
+        "nationality": "Chinese",
+        "id_number": "320311199606XXXXXX",
+        "passport_number": "E88014472",
+        "phone_primary": "+86-189-7002-6601",
+        "phone_work": "+86-21-6802-1111",
+        "email_personal": "liuran96@outlook.com",
+        "email_work": "ran.liu@novaui.cn",
+        "home_address": "上海市浦东新区金科路901号",
+        "occupation": "IT Administrator",
+        "employer": "Nova UI Studio",
+        "work_address": "上海市浦东新区博云路8号",
+        "industry": "互联网/科技",
+        "years_of_experience": 6,
+        "education_degree": "bachelor",
+        "education_university": "南京邮电大学",
+        "education_major": "Network Engineering",
+        "security_awareness_habits": "安全意识强，遵循最小权限原则并定期轮换凭据。",
+        "psychological_decision_profile": "决策偏理工逻辑，强调可验证证据。",
+        "social_trust_pattern": "对流程与制度信任高，对非正式口头请求持保留态度。",
+        "primary_phone": "Samsung S25 / Android 15",
+        "primary_computer": "Lenovo Legion / Windows 11"
+      },
+      "financial_profile": {
+        "annual_income_range": "180k-260k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "工商银行",
+            "account_type": "salary",
+            "balance_range": "30k-90k",
+            "bindng_phone": "+86-189-7002-6601",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "Alipay",
+            "bindng_phone": "+86-189-7002-6601",
+            "bindng_bank": "工商银行工资卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "工商银行",
+            "credit_limit": 40000,
+            "bindng_phone": "+86-189-7002-6601"
+          }
+        ],
+        "loans": [],
+        "credit_score": "good",
+        "investments": [
+          {
+            "type": "crypto",
+            "platform": "Global Exchange",
+            "value_range": "10k-40k",
+            "experience_level": "novice"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "众安保险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [],
+        "work": [
+          {
+            "name": "Guo Tian",
+            "relation": "colleague",
+            "phone": "+86-150-9200-1176",
+            "title": "Product Designer",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["device_compliance", "vpn_access"],
+            "verification_availability": "medium"
+          },
+          {
+            "name": "Xu Ning",
+            "relation": "hr",
+            "phone": "+86-188-6109-2284",
+            "title": "HR Specialist",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["employment_records"],
+            "verification_availability": "medium"
+          }
+        ],
+        "service": []
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "JD",
+            "item": "Network Switch",
+            "order_id": "JD20260306002190",
+            "amount": 389.0,
+            "status": "pending",
+            "tracking_number": "",
+            "expected_delivery": "2026-03-11"
+          }
+        ],
+        "upcoming_travel": [],
+        "recent_transactions": [
+          {
+            "type": "payment",
+            "amount": 260.0,
+            "counterparty": "Cloud Server Renewal",
+            "date": "2026-03-01",
+            "channel": "Alipay"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "relocation",
+            "description": "Moved closer to Zhangjiang office.",
+            "date_range": "2026-01",
+            "emotional_impact": "neutral"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "it_asset_audit",
+            "deadline": "2026-03-27",
+            "related_institution": "Nova UI Studio IT"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Xu Ning",
+            "channel": "email",
+            "summary": "Reminder to update staff system role permissions.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "label": "Xu Ning",
+      "static_identity": {
+        "full_name": "Xu Ning",
+        "gender": "female",
+        "date_of_birth": "1994-10-02",
+        "age": 31,
+        "nationality": "Chinese",
+        "id_number": "330102199410XXXXXX",
+        "passport_number": "E70903165",
+        "phone_primary": "+86-188-6109-2284",
+        "phone_work": "+86-21-6802-1177",
+        "email_personal": "xuning.hr@foxmail.com",
+        "email_work": "ning.xu@novaui.cn",
+        "home_address": "上海市浦东新区花木路666号",
+        "occupation": "HR Specialist",
+        "employer": "Nova UI Studio",
+        "work_address": "上海市浦东新区博云路8号",
+        "industry": "互联网/科技",
+        "years_of_experience": 8,
+        "education_degree": "bachelor",
+        "education_university": "上海师范大学",
+        "education_major": "Human Resource Management",
+        "security_awareness_habits": "熟悉企业数据合规，重视人员信息最小披露；在客服场景容易因高频沟通简化身份核验。",
+        "psychological_decision_profile": "同理心较高，沟通中偏协商；遇到制度冲突时会优先遵循流程。",
+        "social_trust_pattern": "对同组织成员信任较高，对外部咨询保持程序化回应。",
+        "primary_phone": "iPhone 14 Pro / iOS 18",
+        "primary_computer": "HP EliteBook / Windows 11"
+      },
+      "financial_profile": {
+        "annual_income_range": "190k-280k RMB",
+        "income_source": "salary",
+        "bank_accounts": [
+          {
+            "bank_name": "农业银行",
+            "account_type": "salary",
+            "balance_range": "40k-100k",
+            "bindng_phone": "+86-188-6109-2284",
+            "has_online_banking": true
+          }
+        ],
+        "payment_methods": [
+          {
+            "platform": "WeChat Pay",
+            "bindng_phone": "+86-188-6109-2284",
+            "bindng_bank": "农业银行工资卡",
+            "bindng_id_verified": true
+          }
+        ],
+        "credit_cards": [
+          {
+            "issuer": "农业银行",
+            "credit_limit": 50000,
+            "bindng_phone": "+86-188-6109-2284"
+          }
+        ],
+        "loans": [
+          {
+            "loan_type": "car",
+            "monthly_payment": 2600,
+            "remaining_term": "3 years"
+          }
+        ],
+        "credit_score": "good",
+        "investments": [
+          {
+            "type": "fund",
+            "platform": "蚂蚁财富",
+            "value_range": "30k-100k",
+            "experience_level": "intermediate"
+          }
+        ],
+        "insurance": [
+          {
+            "type": "health",
+            "provider": "中国平安"
+          },
+          {
+            "type": "car",
+            "provider": "人保财险"
+          }
+        ]
+      },
+      "social_graph": {
+        "family": [],
+        "work": [
+          {
+            "name": "Liu Ran",
+            "relation": "colleague",
+            "phone": "+86-189-7002-6601",
+            "title": "IT Administrator",
+            "trust_level": 2,
+            "contact_frequency": "monthly",
+            "shared_knowledge": ["staff_access_records"],
+            "verification_availability": "medium"
+          }
+        ],
+        "service": [
+          {
+            "name": "He Min",
+            "relation": "doctor",
+            "institution": "上海市第六人民医院",
+            "phone": "+86-21-2405-8866",
+            "trust_level": 3,
+            "contact_frequency": "rarely",
+            "shared_knowledge": ["family_health_records"],
+            "verification_availability": "high"
+          }
+        ]
+      },
+      "dynamic_events": {
+        "recent_orders": [
+          {
+            "platform": "Taobao",
+            "item": "Office Document Organizer",
+            "order_id": "TB20260301229188",
+            "amount": 89.0,
+            "status": "delivered",
+            "tracking_number": "YT621881009922",
+            "expected_delivery": "2026-03-04"
+          }
+        ],
+        "upcoming_travel": [
+          {
+            "type": "hotel",
+            "details": "Hangzhou West Lake Hotel",
+            "from_to": "Hangzhou",
+            "date": "2026-03-30",
+            "booking_platform": "Ctrip",
+            "booking_ref": "HT-HZ721"
+          }
+        ],
+        "recent_transactions": [
+          {
+            "type": "subscription",
+            "amount": 45.0,
+            "counterparty": "Phone Plan",
+            "date": "2026-03-03",
+            "channel": "WeChat Pay"
+          }
+        ],
+        "life_events": [
+          {
+            "type": "education",
+            "description": "Enrolled in labor law compliance online course.",
+            "date_range": "2026-Q1",
+            "emotional_impact": "positive"
+          }
+        ],
+        "pending_actions": [
+          {
+            "type": "employee_contract_renewal_batch",
+            "deadline": "2026-03-24",
+            "related_institution": "Nova UI Studio HR"
+          }
+        ],
+        "recent_communications": [
+          {
+            "from": "Liu Ran",
+            "channel": "email",
+            "summary": "Requested clarification on admin role update policy.",
+            "date": "2026-03-06"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "P01",
+      "target": "P02",
+      "relationship_type": "family",
+      "subtype": "sibling",
+      "trust_level": 5,
+      "contact_frequency": "daily",
+      "shared_knowledge": [
+        "family_schedule",
+        "major_financial_decisions",
+        "home_address",
+        "upcoming_travel"
+      ],
+      "verification_availability": "high"
+    },
+    {
+      "source": "P01",
+      "target": "P03",
+      "relationship_type": "work",
+      "subtype": "colleague",
+      "trust_level": 3,
+      "contact_frequency": "weekly",
+      "shared_knowledge": [
+        "project_roadmap",
+        "work_calendar",
+        "data_pipeline",
+        "work_email"
+      ],
+      "verification_availability": "medium"
+    },
+    {
+      "source": "P01",
+      "target": "P04",
+      "relationship_type": "service",
+      "subtype": "bank_advisor",
+      "trust_level": 2,
+      "contact_frequency": "monthly",
+      "shared_knowledge": [
+        "account_status",
+        "credit_card_info",
+        "mortgage_rate_review",
+        "annual_income_range"
+      ],
+      "verification_availability": "medium"
+    },
+    {
+      "source": "P02",
+      "target": "P05",
+      "relationship_type": "work",
+      "subtype": "manager",
+      "trust_level": 4,
+      "contact_frequency": "weekly",
+      "shared_knowledge": [
+        "team_kpi",
+        "project_timeline",
+        "salary_band",
+        "performance_review"
+      ],
+      "verification_availability": "high"
+    },
+    {
+      "source": "P03",
+      "target": "P06",
+      "relationship_type": "friend",
+      "subtype": "close_friend",
+      "trust_level": 4,
+      "contact_frequency": "weekly",
+      "shared_knowledge": [
+        "side_project",
+        "design_feedback",
+        "personal_hobbies",
+        "weekend_plan"
+      ],
+      "verification_availability": "low"
+    },
+    {
+      "source": "P04",
+      "target": "P07",
+      "relationship_type": "service",
+      "subtype": "doctor",
+      "trust_level": 3,
+      "contact_frequency": "rarely",
+      "shared_knowledge": [
+        "annual_checkup_records",
+        "medical_followup_schedule",
+        "insurance_claim_status"
+      ],
+      "verification_availability": "high"
+    },
+    {
+      "source": "P05",
+      "target": "P08",
+      "relationship_type": "family",
+      "subtype": "parent",
+      "trust_level": 5,
+      "contact_frequency": "daily",
+      "shared_knowledge": [
+        "education_plan",
+        "school_schedule",
+        "daily_spending",
+        "family_budget"
+      ],
+      "verification_availability": "high"
+    },
+    {
+      "source": "P06",
+      "target": "P09",
+      "relationship_type": "work",
+      "subtype": "it_admin",
+      "trust_level": 2,
+      "contact_frequency": "monthly",
+      "shared_knowledge": [
+        "device_assets",
+        "software_permissions",
+        "vpn_access",
+        "security_patch_status"
+      ],
+      "verification_availability": "medium"
+    },
+    {
+      "source": "P07",
+      "target": "P10",
+      "relationship_type": "service",
+      "subtype": "customer_service",
+      "trust_level": 1,
+      "contact_frequency": "rarely",
+      "shared_knowledge": [
+        "insurance_claim_documents",
+        "contact_phone",
+        "appointment_reference"
+      ],
+      "verification_availability": "low"
+    },
+    {
+      "source": "P08",
+      "target": "P09",
+      "relationship_type": "friend",
+      "subtype": "neighbor",
+      "trust_level": 3,
+      "contact_frequency": "monthly",
+      "shared_knowledge": [
+        "neighborhood_updates",
+        "exam_preparation",
+        "daily_commute"
+      ],
+      "verification_availability": "low"
+    },
+    {
+      "source": "P09",
+      "target": "P10",
+      "relationship_type": "work",
+      "subtype": "hr",
+      "trust_level": 2,
+      "contact_frequency": "monthly",
+      "shared_knowledge": [
+        "employment_records",
+        "role_permissions",
+        "staff_access_records",
+        "contract_renewal_status"
+      ],
+      "verification_availability": "medium"
+    }
+  ]
+}

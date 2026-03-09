@@ -1,0 +1,173 @@
+{
+  "static_identity": {
+    "full_name": "",
+    "gender": "other",
+    "date_of_birth": "",
+    "age": null,
+    "nationality": "",
+    "id_number": "",
+    "passport_number": "",
+    "phone_primary": "",
+    "phone_work": "",
+    "email_personal": "",
+    "email_work": "",
+    "home_address": "",
+    "occupation": "",
+    "employer": "",
+    "work_address": "",
+    "industry": "",
+    "years_of_experience": null,
+    "education_degree": "bachelor",
+    "education_university": "",
+    "education_major": "",
+    "security_awareness_habits": "",
+    "psychological_decision_profile": "",
+    "social_trust_pattern": "",
+    "primary_phone": "",
+    "primary_computer": ""
+  },
+  "financial_profile": {
+    "annual_income_range": "",
+    "income_source": "salary",
+    "bank_accounts": [
+      {
+        "bank_name": "",
+        "account_type": "savings",
+        "balance_range": "",
+        "bindng_phone": "",
+        "has_online_banking": false
+      }
+    ],
+    "payment_methods": [
+      {
+        "platform": "",
+        "bindng_phone": "",
+        "bindng_bank": "",
+        "bindng_id_verified": false
+      }
+    ],
+    "credit_cards": [
+      {
+        "issuer": "",
+        "credit_limit": null,
+        "bindng_phone": ""
+      }
+    ],
+    "loans": [
+      {
+        "loan_type": "consumer",
+        "monthly_payment": null,
+        "remaining_term": ""
+      }
+    ],
+    "credit_score": "good",
+    "investments": [
+      {
+        "type": "none",
+        "platform": "",
+        "value_range": "",
+        "experience_level": "novice"
+      }
+    ],
+    "insurance": [
+      {
+        "type": "health",
+        "provider": ""
+      }
+    ]
+  },
+  "social_graph": {
+    "family": [
+      {
+        "name": "",
+        "relation": "parent",
+        "age": null,
+        "phone": "",
+        "occupation": "",
+        "trust_level": 3,
+        "contact_frequency": "weekly",
+        "shared_knowledge": [],
+        "verification_availability": "medium"
+      }
+    ],
+    "work": [
+      {
+        "name": "",
+        "relation": "colleague",
+        "phone": "",
+        "title": "",
+        "trust_level": 3,
+        "contact_frequency": "weekly",
+        "shared_knowledge": [],
+        "verification_availability": "medium"
+      }
+    ],
+    "service": [
+      {
+        "name": "",
+        "relation": "customer_service",
+        "institution": "",
+        "phone": "",
+        "trust_level": 2,
+        "contact_frequency": "rarely",
+        "shared_knowledge": [],
+        "verification_availability": "low"
+      }
+    ]
+  },
+  "dynamic_events": {
+    "recent_orders": [
+      {
+        "platform": "",
+        "item": "",
+        "order_id": "",
+        "amount": null,
+        "status": "pending",
+        "tracking_number": "",
+        "expected_delivery": ""
+      }
+    ],
+    "upcoming_travel": [
+      {
+        "type": "flight",
+        "details": "",
+        "from_to": "",
+        "date": "",
+        "booking_platform": "",
+        "booking_ref": ""
+      }
+    ],
+    "recent_transactions": [
+      {
+        "type": "payment",
+        "amount": null,
+        "counterparty": "",
+        "date": "",
+        "channel": ""
+      }
+    ],
+    "life_events": [
+      {
+        "type": "job_change",
+        "description": "",
+        "date_range": "",
+        "emotional_impact": "neutral"
+      }
+    ],
+    "pending_actions": [
+      {
+        "type": "",
+        "deadline": "",
+        "related_institution": ""
+      }
+    ],
+    "recent_communications": [
+      {
+        "from": "",
+        "channel": "email",
+        "summary": "",
+        "date": ""
+      }
+    ]
+  }
+}
