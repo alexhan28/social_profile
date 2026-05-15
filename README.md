@@ -1,4 +1,4 @@
-# Persona Network Graph (PyVis)
+# Persona Network Graph (PyVis) [![Vercel Deploy](https://img.shields.io/github/deployments/alexhan28/social_profile/production?label=vercel&logo=vercel)](https://github.com/alexhan28/social_profile/deployments)
 
 This project provides a **graph generator** for "人物图谱 + 社会关系" using PyVis.
 
